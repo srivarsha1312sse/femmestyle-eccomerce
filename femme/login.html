@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login</title>
+
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        display: flex;
+        flex-direction: column; 
+        justify-content: center;   
+        align-items: center;       
+        background: linear-gradient(45deg,black,pink,purple);
+        background-size: 400% 400%;
+        animation: gradientAnimation 10s ease infinite;
+        font-family: Arial, sans-serif;
+    }
+
+    @keyframes gradientAnimation {
+        0% { background-position: 0% 50%; }
+        50% { background-position: 100% 50%; }
+        100% { background-position: 0% 50%; }
+    }
+
+    h1 {
+        color: white;
+        font-size: 45px;
+        margin-bottom: 20px;
+        text-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+    }
+
+    .login-box {
+        background: rgba(255, 255, 255, 0.1); 
+        padding: 30px;
+        border-radius: 10px;
+        text-align: center;
+        backdrop-filter: blur(5px);
+    }
+
+    label {
+        font-size: 22px;
+        color: white;
+    }
+
+    input {
+        padding: 8px;
+        width: 200px;
+        margin-bottom: 15px;
+    }
+</style>
+</head>
+
+<body>
+
+    <!-- 🔥 Added Train Booking Heading -->
+     <img src="icons8-shopping-mall-50.png" alt="Logo" width="70">
+    <h1><font style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;" color="black"> Femme Style</font></h1>
+    <em><font style="font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif">Ai shopping store</font></em><br>
+
+    <div class="login-box">
+        <h2 style="color:white; font-family: 'Times New Roman', Times, serif;"><font size=6><big>Login</big></font></h2><br>
+
+        
+
+        <label><font style="font-family: 'Times New Roman', Times, serif;">Email:</font></label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <input type="email"><br>
+        <label><font style="font-family: 'Times New Roman', Times, serif;">Password:</font></label>
+        <input type="password"><br><br><br>
+
+        <center>
+        <a href="page1.html" target="_blank">
+        <button style="font-size: 14px; padding: 8px 15px; font-family: 'Times New Roman', Times, serif;">SUBMIT</button>
+        </a>
+        </center>
+    </div>
+
+</body>
+</html>
